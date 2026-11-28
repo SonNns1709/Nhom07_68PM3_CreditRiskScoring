@@ -1,0 +1,14 @@
+{
+    "LOAN": 18000,
+    "MORTDUE": 52000,
+    "VALUE": 98000,
+    "REASON": "HomeImp",
+    "JOB": "Mgr",
+    "YOJ": 7,
+    "DEROG": 0,
+    "DELINQ": 1,
+    "CLAGE": 160,
+    "NINQ": 2,
+    "CLNO": 18,
+    "DEBTINC": 36
+}
