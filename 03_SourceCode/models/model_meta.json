@@ -1,0 +1,26 @@
+{
+  "model": "RF",
+  "threshold": 0.19,
+  "cost_fn_fp": [
+    5,
+    1
+  ],
+  "features": [
+    "LOAN",
+    "MORTDUE",
+    "VALUE",
+    "REASON",
+    "JOB",
+    "YOJ",
+    "DEROG",
+    "DELINQ",
+    "CLAGE",
+    "NINQ",
+    "CLNO",
+    "DEBTINC"
+  ],
+  "sklearn_version": "1.9.0",
+  "trained_on_rows": 4768,
+  "test_roc_auc": 0.9571904233391471,
+  "created": "2026-11-29"
+}
